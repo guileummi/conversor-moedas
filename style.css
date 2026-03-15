@@ -1,0 +1,77 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f6f9;
+}
+
+.container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.converter-form, .currency-row {
+    display: flex;
+    flex-direction: column;
+}
+
+.converter-form {
+    gap: 20px;
+}
+
+.currency-row {
+    gap: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border:1px solid #ccc;
+    font-size: 16px;
+}
+
+button {
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="submit"]{
+    background:#2b7cff;
+    color: white;
+}
+
+button[type="reset"]{
+    background:#e4e4e4;
+}
+
+#iresultado{
+    background:#f0f0f0;
+}
+
+.info{
+    text-align:center;
+}
+
+@media screen and (min-width:768px){
+    .container {
+        max-width: 700px;
+    }
+
+    .currency-input, .currency-select {
+        flex: 1;
+    }
+}

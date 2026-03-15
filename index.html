@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Conversor de Moedas</title>
 </head>
 <body>
@@ -33,10 +34,6 @@
             </div>
 
             <div class="currency-row">
-                <div class="currency-input">
-                    <label for="iresultado">Resultado</label>
-                    <input type="text" id="iresultado" placeholder="Valor convertido" readonly>
-                </div>
                 <div class="currency-select">
                     <label for="ipara">Para</label>
                     <select id="ipara" required>
@@ -52,15 +49,14 @@
                         <option value="ARS">ARS - Peso Argentino</option>
                     </select>
                 </div>
+                <div class="currency-input">
+                    <label for="iresultado">Resultado</label>
+                    <input type="text" id="iresultado" placeholder="Valor convertido" readonly>
+                </div>
             </div>
 
             <button type="submit">Converter Moeda</button>
             <button type="reset">Limpar</button>
-
-            <div class="loading">
-                <div class="spinner"></div>
-                <p>Buscando cotação...</p>
-            </div>
 
             <div class="result"></div>
             <div class="error"></div>
